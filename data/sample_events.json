@@ -1,0 +1,62 @@
+[
+  {
+    "event_id": "EVT-000001",
+    "customer_id": "CUST-0042",
+    "event_type": "page_view",
+    "channel": "web",
+    "page": "/products",
+    "product_id": null,
+    "amount": 0.0,
+    "email": "cust-0042@example.com",
+    "event_ts": "2025-03-15T14:22:10",
+    "is_bot": false
+  },
+  {
+    "event_id": "EVT-000002",
+    "customer_id": "CUST-0042",
+    "event_type": "click",
+    "channel": "web",
+    "page": "/products",
+    "product_id": "SKU-0012",
+    "amount": 0.0,
+    "email": "cust-0042@example.com",
+    "event_ts": "2025-03-15T14:22:45",
+    "is_bot": false
+  },
+  {
+    "event_id": "EVT-000003",
+    "customer_id": "CUST-0042",
+    "event_type": "add_to_cart",
+    "channel": "web",
+    "page": "/cart",
+    "product_id": "SKU-0012",
+    "amount": 0.0,
+    "email": "cust-0042@example.com",
+    "event_ts": "2025-03-15T14:23:12",
+    "is_bot": false
+  },
+  {
+    "event_id": "EVT-000004",
+    "customer_id": "CUST-0042",
+    "event_type": "purchase",
+    "channel": "web",
+    "page": "/checkout",
+    "product_id": "SKU-0012",
+    "amount": 89.99,
+    "email": "cust-0042@example.com",
+    "event_ts": "2025-03-15T14:25:01",
+    "is_bot": false
+  },
+  {
+    "event_id": "EVT-000005",
+    "customer_id": "CUST-0118",
+    "event_type": "search",
+    "channel": "mobile_ios",
+    "page": "/search",
+    "product_id": null,
+    "amount": 0.0,
+    "email": "invalid-email",
+    "event_ts": "2025-03-15T15:01:33",
+    "is_bot": false
+  }
+]

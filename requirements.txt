@@ -1,0 +1,2 @@
+# Optional — only needed for notebook 05 (Kafka producer) outside Databricks
+kafka-python>=2.0.2

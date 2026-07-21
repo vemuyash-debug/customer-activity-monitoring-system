@@ -1,0 +1,14 @@
+# Ignore local / Databricks artifacts
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.log
+
+# Local Spark / Delta scratch (if run outside Databricks)
+spark-warehouse/
+metastore_db/
+checkpoints/
+delta/
+derby.log
